@@ -78,6 +78,18 @@ Rebuild the worldserver afterwards.
 
 Add the loader to `ScriptLoader.cpp`, then rebuild.
 
+### MidnightCore Launcher + MidnightBotAI (WoW 12.1)
+
+| File | Where |
+|------|-------|
+| `LrdPsychoChains-MidnightCore-Launcher-0.1.0.zip` | Extract anywhere permanent and run `LrdPsychoChains MidnightCore Launcher.exe` (never run it from inside the zip) |
+| Your WoW 12.1 client (build 69933) | `F:\TC12-client\` — set once in the launcher's **Settings** |
+| TrinityCore 12.1.0 server stack | `D:\TC12\server\` (`MCML_SERVER_DIR`) |
+| MariaDB | `D:\MariaDB\` (`MCML_MYSQL_DIR`) |
+| `LrdPsychoChains-MidnightBotAI-Server-Module-4.8.zip` | Drop the module into your server's scripts folder and register it (see [projects/midnightbotai](../projects/midnightbotai/)) |
+
+Then press **PLAY** — the launcher starts the database/servers, waits until the world is ready, patches the client and opens the game. The launcher finds the server and database automatically in the usual spots; you only set the client folder once.
+
 ---
 
 ## 5. Scripts & Addons
@@ -87,7 +99,7 @@ Add the loader to `ScriptLoader.cpp`, then rebuild.
 | `scripts/start_all.bat` | `<SERVER_ROOT>\bin\Release\` |
 | `scripts/stop_all.bat` | `<SERVER_ROOT>\bin\Release\` |
 | `scripts/soap.ps1` | `<SERVER_ROOT>\bin\Release\` |
-| Simple DPS Meter addon | `<CLIENT_ROOT>\Interface\AddOns\SimpleDPS\` |
+| Simple DPS Meter addon *(referenced - not yet in repo)* | `<CLIENT_ROOT>\Interface\AddOns\SimpleDPS\` |
 
 Edit the paths inside the scripts to match your install (they use `<SERVER_ROOT>` placeholders).
 

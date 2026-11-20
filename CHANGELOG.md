@@ -2,6 +2,22 @@
 
 Newest first. Written for players and server owners; no code details.
 
+## 2026-10-06
+- **NEW: WoW: Forever page added - a brand-new WORK IN PROGRESS.** A new guide page tracks our separate, self-hosted
+  route for Blizzard's new Classic+ (client line 1.60.1): what it is, how it differs from
+  MidnightCore 12.1, our proposed A+B route (ready-for-Forever + a playable Forever-like realm we
+  own today), and what happens next. Nothing released - research only.
+- **Sheets now cover the 12.1 stack.** The MidnightCore Launcher (0.1.0) and the MidnightBotAI
+  server module (4.8) are listed with sizes and SHA-256 hashes in **CHECKSUMS.txt** and
+  **MANIFEST.md**, and their placement is in **PLACEMENT.md** - so everything the launcher release
+  ships is now verifiable from one place.
+- **Launcher doc fixed** - the "Super quick start", "Downloads" and "Updates" sections were
+  indented as code and rendered wrong on GitHub; that's corrected, and both download hashes are
+  now shown there.
+- **Version note:** the release/dist is **0.1.0** (the compiled launcher assembly may report an
+  internal file version of 1.0.0 - go by the release tag and zip hash).
+- **Simple DPS Meter** addon is marked as *referenced, not yet published* (it isn't in the repo).
+
 ## 2026-09-27
 - **Two download options** on the 12.1 release: the MidnightCore Launcher and the
   optional MidnightBotAI server module (bots). Pick one or both.

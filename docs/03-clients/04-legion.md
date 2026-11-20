@@ -110,7 +110,7 @@ Legion uses **Battle.net-style config** (`Uwow.wtf` / `Config.wtf`) instead of r
 
 ## 8. Addons (Legion-specific)
 
-Legion addon folder: `Interface/AddOns/`. Our custom addon (Simple DPS Meter) and examples live in [projects/](../../projects/).
+Legion addon folder: `Interface/AddOns/`. A Simple DPS Meter addon is referenced in [sheets/VERSIONS.md](../../sheets/VERSIONS.md) (not yet published in this repo).
 
 ---
 

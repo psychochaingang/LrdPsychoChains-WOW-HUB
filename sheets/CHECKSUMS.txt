@@ -1,5 +1,5 @@
 # SHA256 Checksums — LrdPsychoChains WOW HUB
-# Generated: 2026-09-12 20:06
+# Generated: 2026-09-12 20:06 · updated 2026-10-06 (added MidnightCore Launcher 0.1.0 + MidnightBotAI 4.8)
 # Verify: Get-FileHash -Algorithm SHA256 "file"
 # Size(GB) | SHA256 | Filename
    16.46 | fed612104085999e8875f077a5ed1e055aac7faaab413a33fed6a23bc2339732 | ChromieCraft_3.3.5a.zip
@@ -23,4 +23,12 @@
     7.71 | 9b04a367096091aee2f843cf8e894d3d74654a0d0a77698046105caa9663eae2 | World_of_Warcraft_1.17.1_build_7100.rar.parts.zip
     0.84 | 0a94467b1b9f08b16ac9d84e196b3d7bf9d8173bafe6eda91e650dfc8aa7115a | legion-data-maps.zip
     5.93 | 7a4d69831783c2304671aadd70b2b7530f785bb92e3315a53782ceed0fe47292 | legion-data-mmaps.zip
-   10.50 | 99f59a1baa18eb21c093b98fa671be6f747a26d2bee668093fc6201997767805 | legion-data-vmaps.zip
+    10.50 | 99f59a1baa18eb21c093b98fa671be6f747a26d2bee668093fc6201997767805 | legion-data-vmaps.zip
+
+# --- MidnightCore Launcher + MidnightBotAI (WoW 12.1 stack) ---
+# Distributed on the GitHub release tag: launcher-v0.1.0-preview
+# Size(MB) | SHA256 | Filename
+# The launcher zip is the canonical dist for the 12.1 stack (GUI + cli\mcml.exe).
+# The bot module is the optional MidnightBotAI 4.8 server module for TrinityCore 12.1.
+    9.01 | 69275993E2F2D570F29BD0A1F2D6E7C28254C1E26554B069BEF744E25B6ED2D3 | LrdPsychoChains-MidnightCore-Launcher-0.1.0.zip
+    0.06 | 04B544F5424AA8C912A4E16E5CAF429AF9D71F3D3A4B6D53FC7FD6351ED9D8D4 | LrdPsychoChains-MidnightBotAI-Server-Module-4.8.zip

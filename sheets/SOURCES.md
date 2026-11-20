@@ -32,6 +32,8 @@
 | Turtle WoW 1.17.x | Turtle WoW project site |
 | WotLK 3.3.5a | ChromieCraft (public download) |
 | Legion 7.3.5 | UWoW / EmuCoach repack (the data source LegionCore expects) |
+| WoW 12.1 (MidnightCore) | official Blizzard client, build **12.1.0.69933** - patched by the MidnightCore launcher; see [docs/03-clients/05-wow12.md](../docs/03-clients/05-wow12.md), plus the *WoW exes collection* package below |
+| WoW: Forever 1.60.x | official Blizzard beta (subscription); **no preservation source yet** - status page [docs/11-wow-forever.md](../docs/11-wow-forever.md) |
 | Archive.org preservation | `https://archive.org` — search "World of Warcraft [version]" |
 
 ---

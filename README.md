@@ -28,6 +28,7 @@
 | See the master file list | [sheets/MANIFEST.md](sheets/MANIFEST.md) |
 | Verify a download | [sheets/CHECKSUMS.txt](sheets/CHECKSUMS.txt) |
 | Launch the game (12.1 + TrinityCore) | [MidnightCore Launcher](docs/10-launcher.md) |
+| Plan a WoW: Forever realm (NEW WIP) | [WoW: Forever](docs/11-wow-forever.md) |
 | See what changed recently (returning users) | [CHANGELOG.md](CHANGELOG.md) |
 | Report a problem or ask for help | [Open an issue](https://github.com/psychochaingang/LrdPsychoChains-WOW-HUB/issues) |
 
@@ -39,6 +40,7 @@
 | The Burning Crusade | 2.4.3 (8606) | ✅ tested | [guide](docs/03-clients/02-tbc.md) |
 | Wrath of the Lich King | 3.3.5a (12340) | ✅ tested | [guide](docs/03-clients/03-wotlk.md) |
 | Legion | 7.3.5 (26972) | ✅ tested | [guide](docs/03-clients/04-legion.md) |
+| WoW 12.1 (MidnightCore) | 12.1.0 (69933) | ? tested | [guide](docs/03-clients/05-wow12.md) |
 
 ## 🖥️ Servers
 

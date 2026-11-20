@@ -23,6 +23,14 @@ Every version in this hub at a glance. Full details in [docs/02-version-matrix.m
 | Launcher | **MidnightCore** | 0.1.0 | all-in-one start, world-ready wait, bot status card |
 | Bots | **MidnightBotAI** | 4.8 | tank/healer/damage team (optional server module) |
 
+## WoW: Forever Stack (NEW - WORK IN PROGRESS)
+
+| Piece | Version | Builds seen | Notes |
+|-------|---------|-------------|-------|
+| Game client | 1.60.1 | 69913 / 69977 / 70009 / 70170 / 70205 (beta) | not bundled - separate install |
+| Server core | none yet | - | no public Forever emulator; tracking |
+| Our realm (Route B) | planned | - | AzerothCore 1.12, level-60, + community bots |
+| Status page | research | - | [docs/11-wow-forever.md](../docs/11-wow-forever.md) |
 ## Server Cores
 
 | Core | Version | Source | Notes |
@@ -39,7 +47,7 @@ Every version in this hub at a glance. Full details in [docs/02-version-matrix.m
 | MidnightBotAI | 4.8 | TrinityCore 12.1 playerbot system (code + docs, plain-language changelog) |
 | MidnightCore Launcher | 0.1.0 | WoW 12.1 + TrinityCore 12.1.0 launcher (all-in-one start) |
 | WotLK Custom Scripts | 1.0 | AzerothCore custom scripts |
-| Simple DPS Meter | 1.0 | Legion 7.3.5 addon |
+| Simple DPS Meter | 1.0 | Legion 7.3.5 addon *(referenced - not yet published in this repo)* |
 
 ## Data File Format Versions (7.3.5)
 

@@ -25,6 +25,15 @@ Spreadsheet version: [manifest.csv](manifest.csv) · Verify with [CHECKSUMS.txt]
 | 9 | `SPPNXTLegion-Data.7z` | Legion server data | 5.15 GB | `dcf40bb5…` | `<SERVER_ROOT>\SPPNXT\Data` |
 | 10 | LegionData (`dbc/maps/vmaps/mmaps/cameras/gt`) | 26972 data set | 18.1 GB | *(torrent)* | `<SERVER_ROOT>\Data` |
 
+## WoW 12.1 Stack (MidnightCore) — GitHub release
+
+Distributed on the release tag **[launcher-v0.1.0-preview](https://github.com/psychochaingang/LrdPsychoChains-WOW-HUB/releases/tag/launcher-v0.1.0-preview)** (no game files; bring your own licensed client + private server).
+
+| # | Package | Version | Size | SHA256 (short) | For whom |
+|---|---------|---------|------|----------------|----------|
+| 14 | `LrdPsychoChains-MidnightCore-Launcher-0.1.0.zip` | 0.1.0 | 9.0 MB | `69275993…` | Everyone playing on their own 12.1 server |
+| 15 | `LrdPsychoChains-MidnightBotAI-Server-Module-4.8.zip` | 4.8 | 59 KB | `04B544F5…` | Server owners who want an AI party |
+
 ## Our Code (in this repo)
 
 | # | Package | Version | Size | Location |
@@ -51,6 +60,8 @@ d0d17a57e4b319c8030d09c2bd525e398d373198fe3b6ac2259d5f1e394802fd  World.of.Warcr
 44b6ada053d8e482e2a106d3c9b4dc17490eb1f904917fd6766fd5a316cf1684  World.of.Warcraft.1.17.1_build_7100.part3.rar
 1aa5f0b32e05f027ef0cf660894d144fb232edd16fa34004388d64f9eafce36b  World.of.Warcraft.1.17.1_build_7100.part4.rar
 2f70a7b218b7d3f258a46e849aac6d88a1327eda5f1bc1222fb55fd40e61a0a8  World.of.Warcraft.1.17.1_build_7100.part5.rar
+69275993E2F2D570F29BD0A1F2D6E7C28254C1E26554B069BEF744E25B6ED2D3  LrdPsychoChains-MidnightCore-Launcher-0.1.0.zip
+04B544F5424AA8C912A4E16E5CAF429AF9D71F3D3A4B6D53FC7FD6351ED9D8D4  LrdPsychoChains-MidnightBotAI-Server-Module-4.8.zip
 ```
 
 ---
