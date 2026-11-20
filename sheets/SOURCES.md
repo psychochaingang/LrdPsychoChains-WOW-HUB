@@ -34,7 +34,7 @@
 | Legion 7.3.5 | UWoW / EmuCoach repack (the data source LegionCore expects) |
 | WoW 12.1 (MidnightCore) | official Blizzard client, build **12.1.0.69933** - patched by the MidnightCore launcher; see [docs/03-clients/05-wow12.md](../docs/03-clients/05-wow12.md), plus the *WoW exes collection* package below |
 | WoW: Forever 1.60.x | official Blizzard beta (subscription); **no preservation source yet** - status page [docs/11-wow-forever.md](../docs/11-wow-forever.md) |
-| Archive.org preservation | `https://archive.org` — search "World of Warcraft [version]" |
+| Preservation copies | the torrents in [torrents/](../torrents/) - each verified by SHA-256 against [CHECKSUMS.txt](CHECKSUMS.txt) |
 
 ---
 
@@ -101,27 +101,35 @@ Direct downloads via BitTorrent. `.torrent` files live in [torrents/](../torrent
 
 **Seeding note:** if the swarm is slow, that's normal for a fresh torrent — leave your client running and others will connect via DHT. The Legion client is the biggest (67 GB) — expect it to take a while.
 
-## Archive.org Mirrors
+## Verifying a download
 
-> archive.org items (direct download + their auto-seeded torrents) will be listed here as they are uploaded.
-> Each item page gives a direct download link for every file.
+Every package above is published with a SHA-256 manifest in this folder. After
+a torrent finishes, check the files match before running anything:
 
-| Package | Version | Size | Link |
-|---------|---------|------|------|
-| Legion client | 7.3.5.26972 | 67.1 GB | https://archive.org/details/lrdpsychochains-legion-7.3.5.26972-client |
-| Legion server data (archives) | 7.3.5.26972 | 17.3 GB | https://archive.org/details/lrdpsychochains-legion-26972-server-data-archives |
-| WotLK client | 3.3.5a.12340 | 16.5 GB | https://archive.org/details/lrdpsychochains-wotlk-3.3.5a-12340-client |
-| SPPNXT repack + data | 7.3.5 | 10.6 GB | https://archive.org/details/lrdpsychochains-sppnxt-legion-repack |
-| WoW exes collection | many builds | 8.1 GB | https://archive.org/details/lrdpsychochains-wow-exes-collection |
-| TBC client + repack | 2.4.3.8606 | 8.0 GB | https://archive.org/details/lrdpsychochains-tbc-2.4.3.8606-client |
-| Vanilla / Turtle client | 1.17.1.7100 | 7.7 GB | https://archive.org/details/lrdpsychochains-vanilla-turtle-1.17.1-client |
-| Server repack | — | 4.0 GB | https://archive.org/details/lrdpsychochains-server-repack |
-| Turtle patch | 1.17.2 | 1.9 GB | https://archive.org/details/lrdpsychochains-turtle-1.17.2-patch |
+```
+sha256sum -c <package>.sha256
+```
+
+On Windows, from the folder that holds the package directory:
+
+```
+Get-Content <package>.sha256 | ForEach-Object {
+    $hash, $path = $_ -split ' \*'
+    if ((Get-FileHash -Algorithm SHA256 $path).Hash.ToLower() -ne $hash) { "FAILED: $path" }
+}
+```
+
+Every line should report OK and nothing should print FAILED.
+
+**Why this rather than a mirror:** a hash file is small, can be copied anywhere,
+and cannot go stale. If a mirror later disappears, the manifest still proves a
+download was correct.
 
 **Packaging notes:**
-- Legion server data archives: `maps`, `mmaps` and `vmaps` are provided as zip archives (extract over your `Data` folder). Single files keep archive.org's per-item task queue from being overwhelmed.
-- Vanilla / Turtle client and Server repack: the multi-part RAR sets are wrapped in one store-mode zip (archive.org rejects multi-volume RAR sets). Unzip, then unpack the RAR parts as usual.
-- Each item page has a direct download for every file plus archive.org's own auto-seeded torrent.
+- Legion server data: `maps`, `mmaps` and `vmaps` are separate zip archives;
+  extract them over your `Data` folder.
+- Vanilla / Turtle client and Server repack: the multi-part RAR sets are wrapped
+  in one store-mode zip. Unzip, then unpack the RAR parts as usual.
 
 ---
 

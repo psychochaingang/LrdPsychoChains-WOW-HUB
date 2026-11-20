@@ -74,4 +74,4 @@ d0d17a57e4b319c8030d09c2bd525e398d373198fe3b6ac2259d5f1e394802fd  World.of.Warcr
   Get-FileHash -Algorithm SHA256 "file.rar"
   ```
 - **Torrent packages** (client folders + LegionData) get their hashes when the torrents are created.
-- **Distribution**: [SOURCES.md](SOURCES.md) (direct links) · torrents + archive.org mirrors listed there as they go live.
+- **Distribution**: [SOURCES.md](SOURCES.md) — torrents with magnet links, plus SHA-256 checksums for every package.

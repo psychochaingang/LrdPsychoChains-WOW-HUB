@@ -58,7 +58,7 @@
 | [**MidnightCore Launcher**](docs/10-launcher.md) | **v0.1.0** — all-in-one launcher for the self-hosted WoW 12.1 + TrinityCore 12.1.0 stack (starts database/servers, patches the client, launches the game) |
 | [WotLK Custom Scripts](projects/wotlk-custom/) | AzerothCore custom systems (party controller, custom scripts) |
 
-> **🤖 Want to test the Legion bots without compiling?** [**LegionBotAI Server Pack v1.2**](https://github.com/psychochaingang/LrdPsychoChains-WOW-HUB/releases/tag/v1.2) — prebuilt LegionCore 7.3.5 worldserver with the bot system compiled in, base databases, bot account + 8 ready-made bot characters and a quick-start guide. Mirror: [archive.org](https://archive.org/details/lrdpsychochains-legionbotai-server-pack).
+> **🤖 Want to test the Legion bots without compiling?** [**LegionBotAI Server Pack v1.2**](https://github.com/psychochaingang/LrdPsychoChains-WOW-HUB/releases/tag/v1.2) — prebuilt LegionCore 7.3.5 worldserver with the bot system compiled in, base databases, bot account + 8 ready-made bot characters and a quick-start guide. Checksums for every release asset are in [sheets/CHECKSUMS.txt](sheets/CHECKSUMS.txt).
 
 ## 🕹 WoW 12.1 Stack (MidnightCore — Launcher + Bots)
 

@@ -116,10 +116,10 @@ See [known issues](05-data-files/07-known-issues.md) for the full diagnosis of e
 
 Full link lists live in [sheets/SOURCES.md](../sheets/SOURCES.md). Summary:
 
-- **Vanilla / Turtle**: Turtle WoW project site; archive.org preservation items
-- **TBC 2.4.3**: community repacks; archive.org
-- **WotLK 3.3.5a**: ChromieCraft (public download), Warmane, archive.org
-- **Legion 7.3.5**: UWoW/EmuCoach repack (the data source LegionCore expects), community repacks, archive.org
+- **Vanilla / Turtle**: Turtle WoW project site; community preservation copies
+- **TBC 2.4.3**: community repacks
+- **WotLK 3.3.5a**: ChromieCraft (public download), Warmane
+- **Legion 7.3.5**: UWoW/EmuCoach repack (the data source LegionCore expects), community repacks
 - **Server cores**: their GitHub repositories (always free, always current)
 - **Tools**: official TrinityCore tool releases for each build tag
 

@@ -45,7 +45,7 @@ So hosting the files here is both **against copyright** and **physically impossi
 
 We're not lawyers and this isn't legal advice. Here's the community's actual reality:
 
-- **Community client re-uploads** (archive.org, MEGA, Google Drive, torrents): This is where all old clients circulate. It is a **preservation/tolerance grey zone** — Blizzard generally goes after *large public servers* and *sellers*, not individuals downloading an old client for personal use. We link, you decide.
+- **Community client re-uploads** (community mirrors, MEGA, Google Drive, torrents): This is where all old clients circulate. It is a **preservation/tolerance grey zone** — Blizzard generally goes after *large public servers* and *sellers*, not individuals downloading an old client for personal use. We link, you decide.
 - **Repacks**: The *core* (server software) is legitimate open source. The *data* bundled inside was extracted from a Blizzard client — that part is grey. The cleanest path is extracting data from a client **you possess** (see our [extraction guide](05-data-files/06-extraction-guide.md)).
 - **"Abandonware"**: The community argument that dead versions are fair game. It is **not a legal shield** — just the practical reality of a 20-year-old emulation scene.
 
@@ -63,10 +63,10 @@ We're not lawyers and this isn't legal advice. Here's the community's actual rea
 
 ## 5. Takedown reality
 
-If a repo or archive.org item receives a DMCA notice:
+If a repo or a hosted package receives a DMCA notice:
 
 - **GitHub**: the repo is disabled, you get a strike; you can counter-notice (legally risky) or comply. A docs-only repo gives no reason for a notice.
-- **archive.org**: individual items can be removed; the account usually survives. The community norm is: re-upload elsewhere, keep going.
+- **File hosts**: individual files or accounts can be removed. The community norm is: re-upload elsewhere, keep going.
 - **Torrents**: no central host to take down — that's why the scene uses them.
 
 This is why our structure is: **docs live forever in Git, files live in multiple replaceable places.**
